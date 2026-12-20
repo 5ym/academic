@@ -13,5 +13,5 @@ jobs:
   pdf:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: 5ym/seisho@v2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: 5ym/seisho@6c74152b052e479f269633a598bf01e2ff762a6e # v2
